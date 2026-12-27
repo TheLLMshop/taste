@@ -4,6 +4,7 @@ title: Your Taste Name
 domain: painting | print | film | photography | architecture | textile | music | writing | anything
 feeling: one line, how it feels to be near it
 from: place, people and time
+after: optional, the person, book or manifesto whose ideas this is built on
 by: your-github-username
 status: reviewed
 palette: ["#000000", "#FFFFFF"]
