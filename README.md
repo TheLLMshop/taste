@@ -6,6 +6,10 @@ AI can make anything now, and most of it looks the same. The tools are not short
 
 Each one is a short text file that an AI can read before it makes your website, poster, image or video.
 
+> "AI provided base-level intelligence and domain knowledge and cut through the jargon; now agents provide a lot of agency. So what's left is creativity, taste…"
+>
+> Naval Ravikant, [*The AI Industrial Revolution*](https://nav.al/industrial), June 2026
+
 [![Six posters for the same tea stall. Top: Swiss Grid, Risograph Zine, Ukiyo-e. Bottom: Truck Art, Matchbox Label, Film Noir.](examples/barsaat/six-tastes.webp)](examples/README.md)
 
 *One brief, six tastes: a poster for a made-up tea stall that opens only when it rains. Claude made each one by following a file from this repo. [See how](examples/README.md).*
@@ -17,6 +21,20 @@ When nobody tells an AI what to care about, it gives you the average of everythi
 It isn't only a feeling. In [a 2025 study](https://pmc.ncbi.nlm.nih.gov/articles/PMC12827715/), researchers let an image generator and an image describer pass a picture back and forth, 700 separate times. However different the starting points were, the pictures drifted towards the same 12 generic motifs.
 
 Telling an AI "don't be generic" doesn't fix that, because there is nothing on the other side to move towards. Taste is a position. It loves some things, refuses others, and can say why. That has to come from people, and from many different people, or we only swap one average for another.
+
+## What we mean by taste
+
+**Taste is noticing.** You see that a chair is two inches too far from the table, and now you can't stop seeing it. Most of taste is attention, paid for a long time to something you love.
+
+**Taste is refusing.** Anyone can list what they like. What gives a piece its character is everything its maker turned down. That's why every file here has a *Refuse* section, and why it's the hardest one to write.
+
+**Taste comes from somewhere.** It grows out of a street, a kitchen, a trade, a language, a particular light at 5pm. A matchbox from Sivakasi and a poster from Zürich are both right, and they agree on almost nothing.
+
+**Taste is not luxury.** It has nothing to do with money, or with beige. A truck painter has it. So does a grandmother who won't serve chai in the wrong cup.
+
+**Taste can be taught, partly.** You can't hand someone your eye. You can tell them where to look, what to avoid and how to know when it's finished, which is how apprentices have always learned. That is what these files do for an AI.
+
+Ira Glass, who makes *This American Life*, said that people who do creative work ["get into it because we have good taste"](https://kottke.org/20/12/the-gap-between-having-good-taste-and-doing-good-work), and then spend years learning to make things as good as that taste. AI has the opposite problem. It got the making first, and is still waiting for the taste.
 
 ## Use it
 
