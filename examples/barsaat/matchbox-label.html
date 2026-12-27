@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Barsaat, matchbox-label</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chango&family=Rozha+One&display=block">
+<style>body{margin:0;background:#f7ebd0}svg{display:block;width:100%;max-width:800px;height:auto;margin:auto}</style>
+<svg viewBox="0 0 800 1000" text-anchor="middle">
+  <defs><path id="arc" d="M118 330A300 236 0 0 1 682 330"/><clipPath id="o"><ellipse cx="400" cy="520" rx="266" ry="296"/></clipPath></defs>
+  <rect width="800" height="1000" fill="#f7ebd0"/>
+  <rect x="34" y="34" width="732" height="932" fill="#d7261e"/>
+  <rect x="55" y="57" width="696" height="892" fill="none" stroke="#f6c231" stroke-width="12"/><rect x="74" y="75" width="656" height="854" fill="none" stroke="#f7ebd0" stroke-width="3"/>
+  <!-- yellow plate slips 4px -->
+  <ellipse cx="404" cy="524" rx="266" ry="296" fill="#f6c231"/>
+  <g clip-path="url(#o)" id="rays" fill="#f7ebd0"></g>
+  <ellipse cx="400" cy="520" rx="266" ry="296" fill="none" stroke="#1b1b1b" stroke-width="6"/>
+  <!-- the frog, who is serious -->
+  <g stroke="#1b1b1b" stroke-width="7" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M546 676L546 392" stroke-width="12"/>
+    <path d="M330 404C372 268 672 262 748 392C716 372 682 374 660 398C630 370 584 370 552 396C520 370 470 372 444 400C414 378 366 380 330 404Z" fill="#d7261e"/>
+    <path d="M546 292V270" stroke-width="10"/>
+    <path d="M234 752C184 700 206 612 268 610L330 744Z" fill="#14532d"/><path d="M546 752C606 700 586 612 520 610L462 744Z" fill="#14532d"/>
+    <path d="M272 566C240 660 262 762 392 764C526 762 548 660 512 566Z" fill="#14532d"/>
+    <path d="M308 600C290 680 316 746 392 746C470 746 494 680 476 600Z" fill="#f7ebd0"/>
+    <path d="M232 540C222 470 296 440 392 440C488 440 562 470 552 540C544 594 470 612 392 612C314 612 240 594 232 540Z" fill="#14532d"/>
+    <circle cx="300" cy="448" r="42" fill="#14532d"/><circle cx="484" cy="448" r="42" fill="#14532d"/>
+    <circle cx="300" cy="450" r="25" fill="#f7ebd0"/><circle cx="484" cy="450" r="25" fill="#f7ebd0"/>
+    <path d="M283 452h34M467 452h34" stroke-width="11"/>
+    <path d="M262 404L330 414M522 404L454 414" stroke-width="13"/>
+    <path d="M258 540C330 566 454 566 526 540" fill="none" stroke-width="8"/>
+    <path d="M512 640C540 624 566 634 566 656C566 676 540 684 514 676" fill="#14532d"/>
+    <path d="M330 640h74l-10 84h-54Z" fill="#d7261e"/><path d="M328 640h78" stroke="#f7ebd0" stroke-width="9"/><path d="M328 634h78M330 640l10 84h54l10-84" fill="none"/>
+    <path d="M276 640C290 664 310 678 336 678M508 676C480 694 430 700 402 684" fill="none" stroke="#1b1b1b" stroke-width="22"/><path d="M276 640C290 664 310 678 336 678M508 676C480 694 430 700 402 684" fill="none" stroke="#14532d" stroke-width="10"/>
+    <path d="M180 770L236 744L276 772L190 786ZM604 770L548 744L508 772L594 786Z" fill="#14532d"/>
+  </g>
+  <text font-family="Chango" font-size="92" fill="#1b1b1b" dx="5" dy="5"><textPath href="#arc" startOffset="50%" textLength="600">BARSAAT</textPath></text>
+  <text font-family="Chango" font-size="92" fill="#f6c231"><textPath href="#arc" startOffset="50%" textLength="600">BARSAAT</textPath></text>
+  <rect x="96" y="832" width="608" height="82" fill="#14532d" stroke="#f7ebd0" stroke-width="4"/>
+  <text x="400" y="869" font-family="Rozha One" font-size="33" fill="#f6c231" letter-spacing="1">SERIOUS FROG TEA</text><text x="400" y="900" font-family="Rozha One" font-size="23" fill="#f7ebd0">Open only in rain. ₹15. Fort, Mumbai</text>
+  <g fill="#f7ebd0" id="drops"></g>
+</svg>
+<script>
+    let r='';for(let i=0;i<18;i++){const a=i*Math.PI/9,b=a+Math.PI/18;r+=`<path d="M400 520L${400+500*Math.cos(a)} ${520+500*Math.sin(a)}L${400+500*Math.cos(b)} ${520+500*Math.sin(b)}Z"/>`}
+    document.getElementById('rays').innerHTML=r;
+    document.getElementById('drops').innerHTML=[[118,452],[682,560],[118,762],[682,762]].map(([x,y])=>`<path d="M${x} ${y-32}C${x+24} ${y+4} ${x+18} ${y+26} ${x} ${y+26}C${x-18} ${y+26} ${x-24} ${y+4} ${x} ${y-32}Z"/>`).join('')
+  </script>
+</html>

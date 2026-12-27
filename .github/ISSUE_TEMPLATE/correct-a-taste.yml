@@ -1,0 +1,16 @@
+name: Correct a taste
+description: You know this tradition and we got something wrong.
+title: "Correction: "
+labels: [correction]
+body:
+  - type: input
+    id: which
+    attributes: { label: Which taste? }
+    validations: { required: true }
+  - type: textarea
+    id: wrong
+    attributes: { label: "What's wrong, and what should it say?" }
+    validations: { required: true }
+  - type: input
+    id: you
+    attributes: { label: "How do you know it? (optional)", description: "You make it, study it, grew up with it..." }

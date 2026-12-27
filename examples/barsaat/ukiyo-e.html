@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Barsaat, ukiyo-e</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Yatra+One&family=Shippori+Mincho:wght@600&display=block">
+<style>body{margin:0;background:#eadfc8}svg{display:block;width:100%;max-width:800px;height:auto;margin:auto}</style>
+<svg viewBox="0 0 800 1000">
+  <defs>
+    <linearGradient id="bokashi" x2="0" y2="1"><stop offset="0" stop-color="#17294a"/><stop offset=".34" stop-color="#17294a" stop-opacity="0"/></linearGradient>
+    <clipPath id="f"><rect x="30" y="30" width="740" height="940"/></clipPath>
+    <style>.l{stroke:#22201d;stroke-width:3;stroke-linejoin:round;stroke-linecap:round}</style>
+  </defs>
+  <rect width="800" height="1000" fill="#f3ebd9"/>
+  <g clip-path="url(#f)">
+    <rect width="800" height="1000" fill="#d9d2bd"/>
+    <!-- far shore, sea, sea wall: stacked up the page, no horizon line to speak of -->
+    <path d="M30 330 L30 292 L90 292 V262 H138 V286 H190 V240 H214 V286 H280 V268 H330 V296 H402 V250 H440 V290 H520 V276 H580 V300 H660 V270 H700 V292 H770 V330Z" fill="#8d9a92"/>
+    <rect y="328" width="800" height="250" fill="#5f7f94"/>
+    <g fill="none" class="l" style="stroke-width:2.2;stroke:#1f3a5f"><path d="M30 376q36-16 72 0t72 0 72 0 72 0"/><path d="M420 402q36-16 72 0t72 0 72 0 72 0 72 0"/><path d="M90 452q42-18 84 0t84 0 84 0"/><path d="M470 482q42-18 84 0t84 0 84 0"/><path d="M30 524q48-20 96 0t96 0 96 0 96 0"/></g>
+    <path class="l" d="M0 580 L800 540 V612 L0 656Z" fill="#b9ad94"/>
+    <path class="l" d="M0 656 L800 612 V1000 H0Z" fill="#cdbf9f"/>
+    <!-- the small person with the ordinary problem: one sandal has gone -->
+    <g class="l" stroke-width="2.6">
+      <path d="M232 742L228 806L216 812V820H242L250 744Z" fill="#e3b58f"/><path d="M264 742L270 790L262 800L264 807H288L282 744Z" fill="#e3b58f"/>
+      <path d="M212 823H246" style="stroke-width:7"/>
+      <path d="M214 640 C206 684 214 724 220 750 L288 746 C292 706 286 668 276 636 C258 622 228 624 214 640Z" fill="#c8553d"/>
+      <path d="M270 650 C300 660 316 652 330 636 L336 646 C322 672 296 684 270 676Z" fill="#c8553d"/>
+      <path d="M330 622 h20 l-3 26 h-14Z" fill="#f3ebd9"/>
+      <circle cx="243" cy="606" r="21" fill="#e3b58f"/>
+      <path d="M222 604 C220 576 262 572 264 598 C250 594 240 596 222 604Z" fill="#22201d"/>
+      <path d="M216 650 C190 634 178 606 186 578" fill="none" stroke="#22201d" stroke-width="13"/><path d="M216 650 C190 634 178 606 186 578" fill="none" stroke="#c8553d" stroke-width="8"/>
+      <path d="M146 574C142 560 160 556 186 562C212 556 246 560 250 572C252 582 232 584 208 578C184 584 150 586 146 574Z" fill="#7a8b6f"/><path d="M164 584L178 598L200 582" fill="none"/>
+    </g>
+    <!-- rain as ruled lines -->
+    <g id="r" stroke="#22201d" stroke-width="1.5" opacity=".62"></g>
+    <rect width="800" height="1000" fill="url(#bokashi)"/>
+    <!-- foreground umbrella, cut off by the frame -->
+    <g class="l" stroke-width="4">
+      <path d="M352 1000 C372 760 560 560 860 520 L1000 1000Z" fill="#1f3a5f"/>
+      <path d="M352 1000 q34-52 82-34 q30-60 100-32 q44-54 118-8 q50-34 148 8 V1000Z" fill="#17294a"/>
+      <g fill="none" stroke="#eadfc8" stroke-width="3"><path d="M860 520 C660 620 500 800 434 966"/><path d="M860 520 C720 660 600 810 534 934"/><path d="M860 520 C780 680 700 820 652 926"/></g>
+    </g>
+    <!-- title cartouche -->
+    <rect x="664" y="66" width="74" height="318" fill="#c8553d" class="l"/>
+    <g font-family="Yatra One" font-size="54" fill="#f3ebd9" text-anchor="middle"><text x="701" y="136">ब</text><text x="701" y="208">र</text><text x="701" y="280">सा</text><text x="701" y="352">त</text></g>
+    <rect x="606" y="66" width="46" height="214" fill="#f3ebd9" class="l" style="stroke-width:2"/>
+    <text transform="translate(623 78) rotate(90)" font-family="Shippori Mincho" font-weight="600" font-size="17" fill="#22201d">Barsaat, Fort, Mumbai</text>
+  </g>
+  <rect x="30" y="30" width="740" height="940" fill="none" stroke="#22201d" stroke-width="4"/>
+  <g font-family="Shippori Mincho" font-weight="600" fill="#22201d"><rect x="52" y="884" width="284" height="66" fill="#f3ebd9" stroke="#22201d" stroke-width="2"/><text x="66" y="911" font-size="18">Tea, only while it rains.</text><text x="66" y="937" font-size="18">Chai ₹15</text></g>
+</svg>
+<script>let h='';for(let i=0;i<74;i++){const x=i*15-70+(i*37%9),y=(i*83%240)-60;h+=`<path d="M${x+110} ${y}L${x} ${y+820+(i*53%200)}"/>`}document.getElementById('r').innerHTML=h</script>
+</html>

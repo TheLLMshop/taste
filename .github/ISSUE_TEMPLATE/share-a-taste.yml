@@ -1,0 +1,33 @@
+name: Share a taste
+description: Tell us about something you find beautiful. No code needed, any language.
+title: "Taste: "
+labels: [taste]
+body:
+  - type: input
+    id: what
+    attributes:
+      label: What is it?
+      description: The narrower the better. A place, a craft, an era, a genre, a habit of your grandmother's.
+    validations: { required: true }
+  - type: textarea
+    id: feeling
+    attributes:
+      label: How does it feel to be near it?
+    validations: { required: true }
+  - type: textarea
+    id: do
+    attributes:
+      label: What does it always do?
+    validations: { required: true }
+  - type: textarea
+    id: refuse
+    attributes:
+      label: What would ruin it?
+      description: What does it never do? What do bad imitations get wrong?
+    validations: { required: true }
+  - type: textarea
+    id: look
+    attributes:
+      label: Where can we see it?
+      description: Real works, places or people. Links or photos you took are welcome.
+    validations: { required: true }

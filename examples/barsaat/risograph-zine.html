@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Barsaat, risograph-zine</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Gaegu:wght@700&display=block">
+<style>body{margin:0;background:#f4f1e6}svg{display:block;width:100%;max-width:800px;height:auto;margin:auto}</style>
+<svg viewBox="0 0 800 1000">
+  <defs>
+    <pattern id="dots" width="11" height="11" patternUnits="userSpaceOnUse" patternTransform="rotate(28)"><circle cx="5" cy="5" r="3.1" fill="#0078bf"/></pattern>
+    <pattern id="pdots" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(-20)"><circle cx="5" cy="5" r="2.5" fill="#ff48b0"/></pattern>
+    <clipPath id="m"><rect x="38" y="38" width="724" height="924"/></clipPath>
+    <style>.p,.b{mix-blend-mode:multiply}.p{fill:#ff48b0}.b{fill:#0078bf}</style>
+  </defs>
+  <rect width="800" height="1000" fill="#f4f1e6"/>
+  <g clip-path="url(#m)" style="isolation:isolate">
+    <rect width="800" height="1000" fill="#f4f1e6"/>
+    <!-- plate one: pink -->
+    <g class="p">
+      <path d="M38 600 L250 584 L470 604 L762 578 V962 H38Z" fill="url(#pdots)"/>
+      <path d="M196 432 L618 420 L574 838 L532 868 L280 874 L240 842Z"/>
+      <path d="M606 494 C742 470 752 690 584 716 L590 664 C680 640 676 536 600 548Z"/>
+    </g>
+    <!-- plate two: blue, shifted 4px right and 3px down everywhere -->
+    <g class="b" transform="translate(4 3)">
+      <path d="M38 38H762V236 C716 292 654 262 628 238 C592 318 496 312 462 256 C424 338 316 322 294 252 C246 316 160 300 142 244 C110 282 66 272 38 244Z"/>
+      <path d="M222 560 L602 546 L574 838 L532 868 L280 874 L240 842Z" fill="url(#dots)"/>
+      <g id="rain"></g>
+      <path d="M330 524 C290 470 372 444 336 392 C318 364 350 344 366 322 C368 372 404 394 380 436 C362 470 386 494 366 522Z"/>
+      <path d="M452 518 C416 474 488 440 458 398 C446 376 470 360 482 340 C488 384 520 402 498 440 C482 470 504 492 486 516Z"/>
+    </g>
+    <text class="p" x="400" y="196" text-anchor="middle" font-family="Bowlby One" font-size="132" textLength="650" style="fill:#f4f1e6;mix-blend-mode:normal">BARSAAT</text>
+    <text class="p" x="396" y="193" text-anchor="middle" font-family="Bowlby One" font-size="132" textLength="650">BARSAAT</text>
+    <g font-family="Gaegu" font-weight="700" class="b">
+      <text x="300" y="700" font-size="58" transform="rotate(-3 300 700)" style="fill:#f4f1e6;mix-blend-mode:normal">no rain,</text>
+      <text x="318" y="754" font-size="58" transform="rotate(-3 318 754)" style="fill:#f4f1e6;mix-blend-mode:normal">no chai</text>
+      <text x="66" y="930" font-size="34">₹15. Fort, Mumbai</text>
+      <text x="560" y="930" font-size="34">no. 23 of 60</text>
+      <text x="58" y="392" font-size="25" transform="rotate(-6 58 392)"><tspan x="58">the only stall</tspan><tspan x="58" dy="27">that hopes for</tspan><tspan x="58" dy="27">bad weather</tspan></text>
+    </g>
+  </g>
+</svg>
+<script>
+    const g=document.getElementById('rain');let h='';
+    [[84,318],[120,505],[84,560],[214,322],[166,515],[560,330],[604,372],[650,330],[700,372],[728,330],[690,440],[734,470],[716,760],[676,800],[118,700],[86,780],[164,800],[190,720]].forEach(([x,y],i)=>h+=`<path d="M${x} ${y}l${9+i%3} ${-2+i%4}l-9 ${46+i%5*4}l-${10-i%3} -2Z"/>`);
+    g.innerHTML=h
+  </script>
+</html>
