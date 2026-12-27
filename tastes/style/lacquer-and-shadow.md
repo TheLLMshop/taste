@@ -27,7 +27,7 @@ Some things are only beautiful in the dark. Light should arrive tired, after pas
 ## Refuse
 
 - Even brightness, white tile, chrome.
-- A spotlight. That's theatre, and belongs to [Candlelit Baroque](candlelit-baroque.md).
+- A spotlight. That's theatre, and belongs to [Candlelit Baroque](../painting/candlelit-baroque.md).
 - Showing everything at once.
 
 ## The human mark

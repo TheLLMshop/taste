@@ -60,81 +60,39 @@ Then ask in your own words:
 
 **Any other tool, including image and video generators**
 
-Open a file in [`tastes/`](tastes/INDEX.md), copy it and paste it in with your request. For image and video tools, the *In practice* section has wording you can use directly.
+Pick a taste from the [index](tastes/INDEX.md), open its file, then copy it and paste it in with your request. For image and video tools, the *In practice* section has wording you can use directly.
 
 ## The library
 
-36 tastes so far.
+The tastes are sorted into folders by art form. You don't have to stay in your lane: a website can take its taste from a quilt, and a video can take one from a garden.
 
-### Painting and print
-
-| Taste | Feels like |
+| Folder | What's inside |
 |---|---|
-| [Ukiyo-e](tastes/ukiyo-e.md) | a passing moment, held flat so you can look at it properly |
-| [Pahari Miniature](tastes/pahari-miniature.md) | a love letter painted with a very fine brush |
-| [Candlelit Baroque](tastes/candlelit-baroque.md) | someone opened a door and caught them |
-| [Quiet Interior](tastes/quiet-interior.md) | an empty room that has just been left, or is waiting |
-| [Spirit and Bone](tastes/spirit-and-bone.md) | five strokes, and the bamboo is moving |
-| [Risograph Zine](tastes/risograph-zine.md) | made by a friend last night, and there are only 60 copies |
-| [Matchbox Label](tastes/matchbox-label.md) | a whole myth on a rectangle you can lose in your pocket |
+| [**painting**](tastes/painting)<br>Painting and drawing | [Candlelit Baroque](tastes/painting/candlelit-baroque.md), [Cut Paper Colour](tastes/painting/cut-paper-colour.md), [Ex-voto](tastes/painting/ex-voto.md), [Pahari Miniature](tastes/painting/pahari-miniature.md), [Quiet Interior](tastes/painting/quiet-interior.md), [Spirit and Bone](tastes/painting/spirit-and-bone.md) |
+| [**print**](tastes/print)<br>Things printed on paper | [Matchbox Label](tastes/print/matchbox-label.md), [Punk Flyer](tastes/print/punk-flyer.md), [Risograph Zine](tastes/print/risograph-zine.md), [Ukiyo-e](tastes/print/ukiyo-e.md) |
+| [**textile**](tastes/textile)<br>Cloth, stitch and dye | [Ajrakh Block Print](tastes/textile/ajrakh-block-print.md), [Boro](tastes/textile/boro.md), [Kantha](tastes/textile/kantha.md), [My Way Quilt](tastes/textile/my-way-quilt.md) |
+| [**craft**](tastes/craft)<br>Objects made by hand | [Itutu](tastes/craft/itutu.md), [Mingei](tastes/craft/mingei.md), [Useful and Beautiful](tastes/craft/useful-and-beautiful.md), [Wabi-sabi](tastes/craft/wabi-sabi.md) |
+| [**street**](tastes/street)<br>Roads, walls and doorsteps | [Kolam](tastes/street/kolam.md), [Truck Art](tastes/street/truck-art.md) |
+| [**design**](tastes/design)<br>Graphic, product and information design | [Less but Better](tastes/design/less-but-better.md), [Memphis](tastes/design/memphis.md), [Quiet Data](tastes/design/quiet-data.md), [Swiss Grid](tastes/design/swiss-grid.md) |
+| [**architecture**](tastes/architecture)<br>Buildings | [Bombay Deco](tastes/architecture/bombay-deco.md), [Courtyard House](tastes/architecture/courtyard-house.md), [Decorated Shed](tastes/architecture/decorated-shed.md), [Raw Concrete](tastes/architecture/raw-concrete.md) |
+| [**film**](tastes/film)<br>Film, editing and animation | [Cut on Feeling](tastes/film/cut-on-feeling.md), [Dogme 95](tastes/film/dogme-95.md), [Film Noir](tastes/film/film-noir.md), [Living Line](tastes/film/living-line.md), [Masala Cinema](tastes/film/masala-cinema.md), [Ozu Stillness](tastes/film/ozu-stillness.md), [Silent Comedy](tastes/film/silent-comedy.md) |
+| [**performance**](tastes/performance)<br>Music, dance and theatre | [Duende](tastes/performance/duende.md), [Nine Rasas](tastes/performance/nine-rasas.md), [Noh](tastes/performance/noh.md) |
+| [**photography**](tastes/photography)<br>Photographs | [Family Snapshot](tastes/photography/family-snapshot.md), [Street Moment](tastes/photography/street-moment.md), [Table After Lunch](tastes/photography/table-after-lunch.md) |
+| [**writing**](tastes/writing)<br>Words | [Haiku Cut](tastes/writing/haiku-cut.md), [Invisible Prose](tastes/writing/invisible-prose.md), [Love Letter](tastes/writing/love-letter.md), [Plain Speech](tastes/writing/plain-speech.md) |
+| [**home**](tastes/home)<br>Rooms, food, gardens and keepsakes | [Irani Café](tastes/home/irani-cafe.md), [Kept Scrapbook](tastes/home/kept-scrapbook.md), [Overgrown Garden](tastes/home/overgrown-garden.md), [Steel Tiffin](tastes/home/steel-tiffin.md) |
+| [**style**](tastes/style)<br>Sensibilities that cross every art form | [Camp](tastes/style/camp.md), [Iki](tastes/style/iki.md), [Lacquer and Shadow](tastes/style/lacquer-and-shadow.md) |
 
-### Textile, craft and folk art
+A few, by how they feel:
 
-| Taste | Feels like |
-|---|---|
-| [Ajrakh Block Print](tastes/ajrakh-block-print.md) | the night sky, folded and worn |
-| [Kantha](tastes/kantha.md) | your grandmother's sari, still keeping you warm |
-| [My Way Quilt](tastes/my-way-quilt.md) | a strict grid that got up and danced |
-| [Truck Art](tastes/truck-art.md) | joy at 60 km/h, with a warning about following too close |
-| [Mingei](tastes/mingei.md) | a bowl nobody signed, which has fed four generations |
-| [Wabi-sabi](tastes/wabi-sabi.md) | the cup you always reach for, the chipped one |
-| [Itutu](tastes/itutu.md) | the calmest person in a room where everything is on fire |
-| [Useful and Beautiful](tastes/useful-and-beautiful.md) | a chair made by someone who whistled while making it |
+- *everyone squinting, nobody ready, all of them there*: [Family Snapshot](tastes/photography/family-snapshot.md)
+- *a jacket that is mostly repairs*: [Boro](tastes/textile/boro.md)
+- *someone was up before you, and wished you well*: [Kolam](tastes/street/kolam.md)
+- *nobody will hurry you, though the owner may shout*: [Irani Café](tastes/home/irani-cafe.md)
+- *you already know it ends badly, and you stay*: [Film Noir](tastes/film/film-noir.md)
 
-### Design and architecture
+Many of these are built on ideas someone has already put into words, such as Tanizaki on shadows, Sontag on camp, Bharata on rasa and Lorca on duende. Each of those files names its source and links to it where we could, and the wording is ours.
 
-| Taste | Feels like |
-|---|---|
-| [Swiss Grid](tastes/swiss-grid.md) | calm authority, like a train timetable that is also beautiful |
-| [Less but Better](tastes/less-but-better.md) | a tool that waits quietly until you need it |
-| [Memphis](tastes/memphis.md) | a serious object wearing a silly hat, and meaning it |
-| [Quiet Data](tastes/quiet-data.md) | a well-drawn map, where the longer you look the more there is |
-| [Raw Concrete](tastes/raw-concrete.md) | small, sheltered and slightly afraid |
-| [Bombay Deco](tastes/bombay-deco.md) | an evening walk by the sea in your good shoes |
-| [Decorated Shed](tastes/decorated-shed.md) | a plain box with a magnificent sign, at 60 miles an hour |
-
-### Film, animation and performance
-
-| Taste | Feels like |
-|---|---|
-| [Film Noir](tastes/film-noir.md) | you already know it ends badly, and you stay |
-| [Ozu Stillness](tastes/ozu-stillness.md) | tea getting cold while a family almost says something |
-| [Dogme 95](tastes/dogme-95.md) | a family dinner filmed by the cousin nobody trusts |
-| [Cut on Feeling](tastes/cut-on-feeling.md) | you didn't see the cut, you only blinked |
-| [Living Line](tastes/living-line.md) | a drawing that seems to have made up its own mind |
-| [Nine Rasas](tastes/nine-rasas.md) | a whole theatre tasting the same emotion at once |
-| [Duende](tastes/duende.md) | the voice cracks and the whole room stops breathing |
-
-### Light, style and everyday life
-
-| Taste | Feels like |
-|---|---|
-| [Lacquer and Shadow](tastes/lacquer-and-shadow.md) | lifting the lid of a black bowl in a dim room |
-| [Iki](tastes/iki.md) | someone who could charm you, and has decided not to try |
-| [Camp](tastes/camp.md) | far too much, performed with a completely straight back |
-| [Kept Scrapbook](tastes/kept-scrapbook.md) | a drawer full of things too small to throw away |
-| [Table After Lunch](tastes/table-after-lunch.md) | everyone was here a minute ago, and it was good |
-
-### Writing
-
-| Taste | Feels like |
-|---|---|
-| [Plain Speech](tastes/plain-speech.md) | a clever friend telling you the truth, quickly |
-| [Invisible Prose](tastes/invisible-prose.md) | you looked up and it was 2am |
-
-About half of these are built on ideas someone has already put into words, such as Tanizaki on shadows, Sontag on camp, Bharata on rasa and Lorca on duende. Each of those files names its source and links to it where we could, and the wording is ours.
-
-The [full index](tastes/INDEX.md) also lists where each one comes from. [`SHELF.md`](SHELF.md) is a reading list of other people's writing on taste. [`SLOP.md`](SLOP.md) is the opposite list: the habits that show nobody was choosing.
+The [full index](tastes/INDEX.md) lists every taste with its feeling and where it comes from. [`SHELF.md`](SHELF.md) is a reading list of other people's writing on taste. [`SLOP.md`](SLOP.md) is the opposite list: the habits that show nobody was choosing.
 
 **An honest note.** These tastes were drafted with AI help to get the library started, so they are marked `starter`. They need people who actually practise these traditions to correct them. An AI writing about taste is exactly the problem this repo is here to solve, and you are the solution.
 
