@@ -6,18 +6,7 @@ AI can make anything now, and most of it looks the same. The tools are not short
 
 Each one is a short text file that an AI can read before it makes your website, poster, image or video.
 
-<table>
-  <tr>
-    <td><img src="examples/barsaat/swiss-grid.webp" alt="Swiss Grid: a huge sideways title, black lines of rain, and one red line falling into a red half-circle cup"></td>
-    <td><img src="examples/barsaat/risograph-zine.webp" alt="Risograph Zine: a pink cup under a blue cloud, printed in two overlapping inks"></td>
-    <td><img src="examples/barsaat/ukiyo-e.webp" alt="Ukiyo-e: a small figure in the rain by the sea, holding a sandal overhead, with an umbrella cropped in front"></td>
-  </tr>
-  <tr>
-    <td><img src="examples/barsaat/truck-art.webp" alt="Truck Art: bordered panels with painted eyes, lotuses and large Hindi lettering"></td>
-    <td><img src="examples/barsaat/matchbox-label.webp" alt="Matchbox Label: a very serious frog holding tea and an umbrella"></td>
-    <td><img src="examples/barsaat/film-noir.webp" alt="Film Noir: a silhouette buying tea inside a single hard cone of light"></td>
-  </tr>
-</table>
+[![Six posters for the same tea stall. Top: Swiss Grid, Risograph Zine, Ukiyo-e. Bottom: Truck Art, Matchbox Label, Film Noir.](examples/barsaat/six-tastes.webp)](examples/README.md)
 
 *One brief, six tastes: a poster for a made-up tea stall that opens only when it rains. Claude made each one by following a file from this repo. [See how](examples/README.md).*
 
