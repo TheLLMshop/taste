@@ -6,19 +6,37 @@
 |---|---|---|---|---|
 | [Ajrakh Block Print](ajrakh-block-print.md) | the night sky, folded and worn | textile | Kutch (India) and Sindh (Pakistan) | starter |
 | [Bombay Deco](bombay-deco.md) | an evening walk by the sea in your good shoes | architecture | Mumbai, 1930s to 1950s | starter |
+| [Camp](camp.md) | far too much, performed with a completely straight back | style | theatres, drag bars and opera houses, much of it queer culture | starter |
 | [Candlelit Baroque](candlelit-baroque.md) | someone opened a door and caught them | painting | Rome, Naples and Utrecht, from about 1600 | starter |
+| [Cut on Feeling](cut-on-feeling.md) | you didn't see the cut, you only blinked | film editing | the cutting room | starter |
+| [Decorated Shed](decorated-shed.md) | a plain box with a magnificent sign, at 60 miles an hour | architecture | the Las Vegas Strip, 1968 | starter |
+| [Dogme 95](dogme-95.md) | a family dinner filmed by the cousin nobody trusts | film | Copenhagen, 13 March 1995 | starter |
+| [Duende](duende.md) | the voice cracks and the whole room stops breathing | music | Andalusia, flamenco and deep song | starter |
 | [Film Noir](film-noir.md) | you already know it ends badly, and you stay | film | Hollywood, 1940s and 1950s, with German Expressionist roots | starter |
+| [Iki](iki.md) | someone who could charm you, and has decided not to try | style | the pleasure quarters and merchant streets of Edo, now Tokyo | starter |
+| [Invisible Prose](invisible-prose.md) | you looked up and it was 2am | writing | American crime paperbacks | starter |
+| [Itutu](itutu.md) | the calmest person in a room where everything is on fire | sculpture | Yoruba culture, West Africa | starter |
+| [Kantha](kantha.md) | your grandmother's sari, still keeping you warm | textile | Bengal, now West Bengal and Bangladesh | starter |
 | [Kept Scrapbook](kept-scrapbook.md) | a drawer full of things too small to throw away | collage | kitchen tables, everywhere, and most Pinterest boards worth following | starter |
+| [Lacquer and Shadow](lacquer-and-shadow.md) | lifting the lid of a black bowl in a dim room | light | Japanese houses before electric light | starter |
+| [Less but Better](less-but-better.md) | a tool that waits quietly until you need it | product design | Frankfurt and Ulm, from the 1950s | starter |
+| [Living Line](living-line.md) | a drawing that seems to have made up its own mind | animation | animation studios of the 1930s | starter |
 | [Matchbox Label](matchbox-label.md) | a whole myth on a rectangle you can lose in your pocket | print | Sivakasi, Tamil Nadu, and match factories worldwide | starter |
 | [Memphis](memphis.md) | a serious object wearing a silly hat, and meaning it | product design | Milan, 1981 to 1987 | starter |
+| [Mingei](mingei.md) | a bowl nobody signed, which has fed four generations | craft | Japan, named in 1925 | starter |
+| [My Way Quilt](my-way-quilt.md) | a strict grid that got up and danced | textile | Gee's Bend, Alabama | starter |
+| [Nine Rasas](nine-rasas.md) | a whole theatre tasting the same emotion at once | performance | India, the Nāṭyaśāstra | starter |
 | [Ozu Stillness](ozu-stillness.md) | tea getting cold while a family almost says something | film | Tokyo, 1949 to 1962 | starter |
 | [Pahari Miniature](pahari-miniature.md) | a love letter painted with a very fine brush | painting | hill courts of the western Himalaya, 17th to 19th century | starter |
 | [Plain Speech](plain-speech.md) | a clever friend telling you the truth, quickly | writing | good letters, good signs and good shopkeepers | starter |
+| [Quiet Data](quiet-data.md) | a well-drawn map, where the longer you look the more there is | information design | statistical atlases of the 1800s, and the people who studied them | starter |
 | [Quiet Interior](quiet-interior.md) | an empty room that has just been left, or is waiting | painting | Copenhagen, around 1900 | starter |
 | [Raw Concrete](raw-concrete.md) | small, sheltered and slightly afraid | architecture | post-war Europe, India, Brazil and Japan | starter |
 | [Risograph Zine](risograph-zine.md) | made by a friend last night, and there are only 60 copies | print | small presses and copy shops, using Japanese stencil duplicators | starter |
+| [Spirit and Bone](spirit-and-bone.md) | five strokes, and the bamboo is moving | ink painting | China, 6th century onward | starter |
 | [Swiss Grid](swiss-grid.md) | calm authority, like a train timetable that is also beautiful | graphic design | Zürich and Basel, 1950s onward | starter |
 | [Table After Lunch](table-after-lunch.md) | everyone was here a minute ago, and it was good | photography | Dutch breakfast paintings, by way of family kitchens | starter |
 | [Truck Art](truck-art.md) | joy at 60 km/h, with a warning about following too close | folk art | highways of India and Pakistan (this file follows the Indian style) | starter |
 | [Ukiyo-e](ukiyo-e.md) | a passing moment, held flat so you can look at it properly | print | Edo-period Japan, 17th to 19th century | starter |
+| [Useful and Beautiful](useful-and-beautiful.md) | a chair made by someone who whistled while making it | decorative arts | Britain, 1860s onward, the Arts and Crafts movement | starter |
 | [Wabi-sabi](wabi-sabi.md) | the cup you always reach for, the chipped one | craft | Japanese tea culture | starter |

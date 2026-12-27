@@ -37,7 +37,7 @@ That's fine for grammar, translation and structure. The opinions have to be your
 
 ## Ground rules
 
-- Write your own words. Don't paste from books, websites or other repos.
+- Write your own words. Don't paste from books, websites or other repos. If your taste is built on someone's ideas, name them in the `after` line and link to the original.
 - Only add images you made, or that are public domain or openly licensed, and say which.
 - No tastes that are "in the style of" a living artist. Describe a tradition, a place, a material or your own eye.
 - For a living or sacred tradition, say who it belongs to and what shouldn't be done with it.
