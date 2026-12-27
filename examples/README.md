@@ -9,9 +9,9 @@ The stall is made up. Claude made all six posters by following the taste files i
 | | | |
 |---|---|---|
 | [![Swiss Grid](barsaat/swiss-grid.webp)](barsaat/swiss-grid.html) | [![Risograph Zine](barsaat/risograph-zine.webp)](barsaat/risograph-zine.html) | [![Ukiyo-e](barsaat/ukiyo-e.webp)](barsaat/ukiyo-e.html) |
-| [Swiss Grid](../tastes/swiss-grid.md) | [Risograph Zine](../tastes/risograph-zine.md) | [Ukiyo-e](../tastes/ukiyo-e.md) |
+| [Swiss Grid](../tastes/design/swiss-grid.md) | [Risograph Zine](../tastes/print/risograph-zine.md) | [Ukiyo-e](../tastes/print/ukiyo-e.md) |
 | [![Truck Art](barsaat/truck-art.webp)](barsaat/truck-art.html) | [![Matchbox Label](barsaat/matchbox-label.webp)](barsaat/matchbox-label.html) | [![Film Noir](barsaat/film-noir.webp)](barsaat/film-noir.html) |
-| [Truck Art](../tastes/truck-art.md) | [Matchbox Label](../tastes/matchbox-label.md) | [Film Noir](../tastes/film-noir.md) |
+| [Truck Art](../tastes/street/truck-art.md) | [Matchbox Label](../tastes/print/matchbox-label.md) | [Film Noir](../tastes/film/film-noir.md) |
 
 The Hindi on the truck reads "evil-eyed one, may your tea go cold". It is a play on the usual curse painted on the back of trucks.
 

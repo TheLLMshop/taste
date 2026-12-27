@@ -6,15 +6,15 @@ license: MIT
 
 # Taste
 
-This folder holds a library of tastes. Each file in `tastes/` is one point of view: what it believes, what it does, what it refuses, and how AI usually gets it wrong. Your job is to pick one, commit to it, and carry it into the work.
+This folder holds a library of tastes. Each file in `tastes/<folder>/` is one point of view: what it believes, what it does, what it refuses, and how AI usually gets it wrong. Your job is to pick one, commit to it, and carry it into the work.
 
 ## Steps
 
 1. **Understand the thing first.** Who is it for, where is it from, what is it actually like? Write down three facts that are true only of this subject. If you don't have them, ask, or look for them in the material you were given.
 
-2. **Choose.** Read `tastes/INDEX.md`, which has one line per taste.
+2. **Choose.** Read `tastes/INDEX.md`, which has one line per taste, grouped by art form. Look beyond the obvious folder: a website can take its taste from a garden, a quilt or a film.
    - If the person named a taste, use it.
-   - If not, choose from the *feeling* column, not from the subject. A Japanese restaurant does not have to be ukiyo-e. Offer two or three that differ strongly, say in one line what each would do to this piece, and recommend one. If you can't ask, take your recommendation and say so.
+   - If not, choose by the *Feeling* column, not from the subject. A Japanese restaurant does not have to be ukiyo-e. Offer two or three that differ strongly, say in one line what each would do to this piece, and recommend one. If you can't ask, take your recommendation and say so.
    - Prefer the choice that surprises slightly and can still be defended.
 
 3. **Read that taste file in full.** Do not work from the index line or from what you already associate with the name.

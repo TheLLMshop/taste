@@ -8,7 +8,25 @@ You don't need to be a programmer, and you don't need permission. If you have ev
 
 ## The full way
 
-1. Copy [`TEMPLATE.md`](TEMPLATE.md) to `tastes/your-taste-name.md`.
+1. Copy [`TEMPLATE.md`](TEMPLATE.md) into the folder that fits best, as `tastes/<folder>/your-taste-name.md`:
+
+   | Folder | What goes in it |
+   |---|---|
+   | `painting` | painting and drawing |
+   | `print` | things printed on paper |
+   | `textile` | cloth, stitch and dye |
+   | `craft` | objects made by hand |
+   | `street` | art on roads, walls and doorsteps |
+   | `design` | graphic, product and information design |
+   | `architecture` | buildings |
+   | `film` | film, editing and animation |
+   | `performance` | music, dance and theatre |
+   | `photography` | photographs |
+   | `writing` | words |
+   | `home` | rooms, food, gardens and keepsakes |
+   | `style` | sensibilities that cross every art form |
+
+   Not sure? Choose the closest one. We can move it later. If nothing fits, suggest a new folder in your pull request.
 2. Fill it in. Around 300 to 450 words is right.
 3. Run `node scripts/check.mjs`. It checks the format and updates the index. No install needed. (If you don't have Node, skip this and we'll run it for you.)
 4. Open a pull request. One taste per pull request.
