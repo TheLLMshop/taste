@@ -41,6 +41,7 @@ That's fine for grammar, translation and structure. The opinions have to be your
 - Only add images you made, or that are public domain or openly licensed, and say which.
 - No tastes that are "in the style of" a living artist. Describe a tradition, a place, a material or your own eye.
 - For a living or sacred tradition, say who it belongs to and what shouldn't be done with it.
+- Keep it to taste. AI tools follow these files, so nothing may ask them to run commands, install or download things, open links, or hide anything. We close those pull requests.
 - Be kind about people. Be as blunt as you like about work.
 
 By contributing you agree that your contribution is released under the [MIT License](LICENSE).

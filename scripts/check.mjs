@@ -39,6 +39,9 @@ for (const file of readdirSync(dir).filter(f => f.endsWith('.md') && f !== 'INDE
     const bullets = (found[s].match(/^- /gm) || []).length
     if (bullets < (minBullets[s] || 0)) fail(`section "${s}" needs at least ${minBullets[s]} points, has ${bullets}`)
   }
+  // AI tools follow these files, so nothing in them may be hidden from a human reader.
+  if (/<!--/.test(text)) fail('contains a hidden HTML comment; please remove it')
+  if (/[\u200B\u200E\u200F\u202A-\u202E\u2060-\u2064\u2066-\u2069\uFEFF\u{E0000}-\u{E007F}]/u.test(text)) fail('contains invisible characters; please retype the affected text')
   const words = body.split(/\s+/).filter(Boolean).length
   if (words > 700) fail(`is ${words} words long; please keep it under 700 so an AI can read it whole`)
   tastes.push({ file, ...meta })
