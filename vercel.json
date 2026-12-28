@@ -6,6 +6,7 @@
   "outputDirectory": "dist",
   "cleanUrls": true,
   "trailingSlash": false,
+  "github": { "silent": true },
   "redirects": [
     { "source": "/github", "destination": "https://github.com/TheLLMshop/taste", "permanent": false },
     { "source": "/share", "destination": "https://github.com/TheLLMshop/taste/issues/new?template=share-a-taste.yml", "permanent": false },
