@@ -1,4 +1,3 @@
-
 ---
 name: woven-light-of-hindustan
 title: The Woven Light of Hindustan — The Art of Indian Jali
@@ -13,14 +12,14 @@ palette: ["#D4B58C", "#F2EADB", "#AD8050", "#49382C", "#E8C87B"]
 # The Woven Light of Hindustan — The Art of Indian Jali
 
 ## What it believes
-
 A wall does not always have to separate.
 It can filter, reveal, protect and breathe.
-
-The beauty of an Indian jali lies in the relationship between solid stone and empty space. Its geometry is not merely decorative; it gives sunlight, air and privacy an architectural form.
-
+The beauty of an Indian jali lies in the relationship between solid stone and empty space. Its geometry is not merely decorative;
+it gives sunlight, air and privacy an architectural form.
 Stone becomes lace, sunlight becomes art, and architecture becomes a conversation between nature and craftsmanship.
-
+During my visit to Rajasthan, I noticed jali designs in several palaces, and I have also seen smaller versions in temples.
+What fascinates me most is the patterned sunlight they create — soft, balanced and peaceful, illuminating the space without overwhelming it.
+I also love seeing how this effect is captured in cinema.
 ## Do
 
 - Carve openings into the material rather than placing patterns on its surface.
