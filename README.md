@@ -6,7 +6,7 @@ AI can make anything now, and most of it looks the same. The tools are not short
 
 Each one is a short text file that an AI can read before it makes your website, poster, image or video.
 
-**[Browse them at taste.thellmshop.com](https://taste.thellmshop.com)**, copy a link and give it to your AI.
+**[Browse them at taste.thellmshop.com](https://taste.thellmshop.com)**, copy a link and give it to your AI. Then **[add your own](#add-your-taste)**: five questions, any language, no code.
 
 > "So the main things left are creativity, taste…"
 >
@@ -78,7 +78,7 @@ The tastes are sorted into folders by art form. You don't have to stay in your l
 | [**design**](tastes/design)<br>Graphic, product and information design | [Less but Better](tastes/design/less-but-better.md), [Memphis](tastes/design/memphis.md), [Quiet Data](tastes/design/quiet-data.md), [Swiss Grid](tastes/design/swiss-grid.md) |
 | [**architecture**](tastes/architecture)<br>Buildings | [Bombay Deco](tastes/architecture/bombay-deco.md), [Courtyard House](tastes/architecture/courtyard-house.md), [Decorated Shed](tastes/architecture/decorated-shed.md), [Raw Concrete](tastes/architecture/raw-concrete.md) |
 | [**film**](tastes/film)<br>Film, editing and animation | [Cut on Feeling](tastes/film/cut-on-feeling.md), [Dogme 95](tastes/film/dogme-95.md), [Film Noir](tastes/film/film-noir.md), [Living Line](tastes/film/living-line.md), [Masala Cinema](tastes/film/masala-cinema.md), [Ozu Stillness](tastes/film/ozu-stillness.md), [Silent Comedy](tastes/film/silent-comedy.md) |
-| [**performance**](tastes/performance)<br>Music, dance and theatre | [Duende](tastes/performance/duende.md), [Nine Rasas](tastes/performance/nine-rasas.md), [Noh](tastes/performance/noh.md) |
+| [**performance**](tastes/performance)<br>Music, dance and theatre | [Duende](tastes/performance/duende.md), [Kingston Dub Version](tastes/performance/kingston-dub-version.md), [Nine Rasas](tastes/performance/nine-rasas.md), [Noh](tastes/performance/noh.md) |
 | [**photography**](tastes/photography)<br>Photographs | [Family Snapshot](tastes/photography/family-snapshot.md), [Street Moment](tastes/photography/street-moment.md), [Table After Lunch](tastes/photography/table-after-lunch.md) |
 | [**writing**](tastes/writing)<br>Words | [Haiku Cut](tastes/writing/haiku-cut.md), [Invisible Prose](tastes/writing/invisible-prose.md), [Love Letter](tastes/writing/love-letter.md), [Plain Speech](tastes/writing/plain-speech.md) |
 | [**home**](tastes/home)<br>Rooms, food, gardens and keepsakes | [Irani Café](tastes/home/irani-cafe.md), [Kept Scrapbook](tastes/home/kept-scrapbook.md), [Overgrown Garden](tastes/home/overgrown-garden.md), [Steel Tiffin](tastes/home/steel-tiffin.md) |
@@ -106,7 +106,10 @@ What does a good wedding card look like in your town? What makes a song sound li
 
 - **No code:** [answer five questions](../../issues/new?template=share-a-taste.yml), in any language.
 - **With a pull request:** copy [`TEMPLATE.md`](TEMPLATE.md) and read [`CONTRIBUTING.md`](CONTRIBUTING.md).
+- **Looking for an idea?** [`WANTED.md`](WANTED.md) lists tastes we'd love to have. Pick one and the form opens with its name filled in.
 - **If we got your tradition wrong:** [tell us](../../issues/new?template=correct-a-taste.yml).
+
+Your username goes on your taste's own page and in the [list of people](https://taste.thellmshop.com/#people) who have added to the library.
 
 We would especially love music, dance, textiles, food, gardens, typography outside the Latin alphabet, games, and anything from a place that rarely appears in design books.
 

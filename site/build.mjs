@@ -1,6 +1,6 @@
 // Builds the website into dist/ from the files in tastes/. No install needed.
 // Usage: node site/build.mjs
-// Links to GitHub go through /github, /share, /correct and /contributing. Their addresses live in vercel.json.
+// Links to GitHub go through /github, /share, /correct, /wanted and /contributing. Their addresses live in vercel.json.
 import { readdirSync, readFileSync, writeFileSync, mkdirSync, cpSync, rmSync } from 'node:fs'
 import { join, dirname } from 'node:path'
 import { fileURLToPath } from 'node:url'
@@ -57,7 +57,7 @@ for (const entry of readdirSync(join(root, 'tastes'), { withFileTypes: true })) 
 }
 tastes.sort((a, b) => a.title.localeCompare(b.title))
 const byName = new Map(tastes.map(t => [t.name, t]))
-const reserved = ['index', 'skill', 'slop', 'template', 'github', 'share', 'correct', 'contributing', '404']
+const reserved = ['index', 'skill', 'slop', 'template', 'github', 'share', 'correct', 'wanted', 'contributing', '404']
 if (byName.size !== tastes.length) throw new Error('two tastes have the same name')
 for (const t of tastes) if (reserved.includes(t.name)) throw new Error(`"${t.name}" is an address the website already uses`)
 
@@ -159,6 +159,10 @@ const card = t => {
 </li>`
 }
 
+// Only names that could be GitHub usernames become links.
+const profile = name => /^[a-z\d][a-z\d-]{0,38}$/i.test(name) ? `<a href="https://github.com/${name}" rel="noopener nofollow">${name}</a>` : esc(name)
+const people = [...new Set(tastes.flatMap(t => t.by))].sort((a, b) => a.localeCompare(b))
+
 const groups = [...new Set(tastes.map(t => t.group).filter(Boolean))].sort()
 const shown = posters.filter(p => byName.has(p.name)).map(p => ({ ...p, title: byName.get(p.name).title }))
 const first = shown[0]
@@ -214,7 +218,7 @@ ${tastes.map(card).join('\n')}
       <blockquote>Read ${HOST}/${first.name}.md and follow it. Make a menu for my café.</blockquote></div>
     <div><h3>Image and video tools</h3><p>Most of them can't open links. Open a taste, press “Copy full text” and paste that instead. The “In practice” part has wording for image prompts.</p></div>
     <div><h3>Claude Code, Codex, Cursor</h3><p>Install the whole library once, then ask for a taste by name.</p>
-      <div class="cmd"><code>npx skills add <span>${SITE}</span></code><button type="button" data-copy="npx skills add ${SITE}">Copy</button></div></div>
+      <div class="cmd"><code>npx skills add <span>TheLLMshop/taste</span></code><button type="button" data-copy="npx skills add TheLLMshop/taste">Copy</button></div></div>
   </div>
 </section>
 
@@ -224,7 +228,7 @@ ${tastes.map(card).join('\n')}
     <p class="lead">You don't need to code, and you don't need to be an artist. You need to care about something specific.</p>
     <p>What does a good wedding card look like in your town? Why is your aunt's kitchen more beautiful than any kitchen on the internet? Answer five questions in any language, and someone will turn them into a file and credit you.</p>
     <p>Most of the library was drafted with AI help to get it started. If you practise one of these traditions, correcting it is the most useful thing you can do.</p>
-    <ul class="also"><li><a href="/correct">Fix something we got wrong</a></li><li><a href="/contributing">Write the file yourself and open a pull request</a></li><li><a href="/github">See the project on GitHub</a></li></ul>
+    <ul class="also"><li><a href="/wanted">See which tastes we are looking for</a></li><li><a href="/correct">Fix something we got wrong</a></li><li><a href="/contributing">Write the file yourself and open a pull request</a></li><li><a href="/github">See the project on GitHub</a></li></ul>
   </div>
   <form id="share" action="/share" method="get">
     ${questions.map(([id, label, hint, rows]) => `<div><label for="q-${id}">${label}</label>${hint ? `<small id="h-${id}">${esc(hint)}</small>` : ''}${rows === 1
@@ -233,7 +237,14 @@ ${tastes.map(card).join('\n')}
     <button type="submit">Continue on GitHub</button>
     <small>This opens GitHub with your answers filled in, and you press the last button there. You need a free GitHub account, and your username will show next to your taste.</small>
   </form>
-</section>`,
+</section>${people.length ? `
+
+<section id="people" class="band">
+  <h2>People who added to it</h2>
+  <ul class="people">
+${people.map(p => `<li>${profile(p)} ${tastes.filter(t => t.by.includes(p)).map(t => `<a href="/${t.name}">${esc(t.title)}</a>`).join(', ')}</li>`).join('\n')}
+  </ul>
+</section>` : ''}`,
 }))
 
 tastes.forEach((t, i) => {
@@ -254,7 +265,7 @@ ${nav}
   <div class="pitch">
     <h1>${esc(t.title)}</h1>
     <p class="lead">${esc(t.feeling)}</p>
-    <p class="from">From ${esc(t.from)}${t.after ? `<br>After ${inline(t.after)}` : ''}${t.by.length ? `<br>Written by ${esc(t.by.join(', '))}` : ''}</p>
+    <p class="from">From ${esc(t.from)}${t.after ? `<br>After ${inline(t.after)}` : ''}${t.by.length ? `<br>Written by ${t.by.map(profile).join(', ')}` : ''}</p>
     <div class="copybox"><div><code>${HOST}/<wbr>${t.name}.md</code><button type="button" data-copy="${link(t.name)}">Copy link</button></div>
     <button type="button" class="second" data-copy-from="raw">Copy full text</button></div>
   </div>

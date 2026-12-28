@@ -28,8 +28,16 @@ You don't need to be a programmer, and you don't need permission. If you have ev
 
    Not sure? Choose the closest one. We can move it later. If nothing fits, suggest a new folder in your pull request.
 2. Fill it in. Around 300 to 450 words is right.
-3. Run `node scripts/check.mjs`. It checks the format and updates the index. No install needed. (If you don't have Node, skip this and we'll run it for you.)
-4. Open a pull request. One taste per pull request.
+3. If you have Node, run `node scripts/check.mjs` to check the format. No install needed. It also rewrites `tastes/INDEX.md`, and you can leave that file out of your pull request. (No Node? Skip this. The same check runs on your pull request.)
+4. Open a pull request. One taste per pull request. Put your GitHub username in `by`, so the credit is yours.
+
+Not sure what to write about? [`WANTED.md`](WANTED.md) lists tastes we'd love to have.
+
+## What happens next
+
+1. Someone reads it, and may ask how you know this taste or ask for something more specific. We don't ask you to agree with us.
+2. Once it's merged, it gets its own page at `taste.thellmshop.com/your-taste-name`, with your username on it.
+3. That page is yours to share. Show it to people who love the same thing, and ask them what you got wrong.
 
 ## What makes a good one
 
