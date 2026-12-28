@@ -5,7 +5,7 @@ domain: music
 feeling: the singer leaves the room and the bass keeps talking
 from: Kingston, Jamaica, sound systems and studios of the early 1970s
 after: Michael Veal, Dub: Soundscapes and Shattered Songs in Jamaican Reggae
-by: TheLLMshop
+by: flaviomartil
 status: starter
 palette: ["#110E0A", "#5C3A21", "#C99A3B", "#E8DFC9"]
 ---
