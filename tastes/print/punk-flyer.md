@@ -4,7 +4,7 @@ title: Punk Flyer
 domain: print
 feeling: Friday, three bands, bring your own glue
 from: photocopiers in New York, London and everywhere after, from 1976
-by: prathmesh-garule
+by: TheLLMshop
 status: starter
 ---
 

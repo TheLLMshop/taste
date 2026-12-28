@@ -5,7 +5,7 @@ domain: craft
 feeling: a bowl nobody signed, which has fed four generations
 from: Japan, named in 1925
 after: Sōetsu Yanagi, with Shōji Hamada and Kanjirō Kawai
-by: prathmesh-garule
+by: TheLLMshop
 status: starter
 ---
 

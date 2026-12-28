@@ -4,7 +4,7 @@ title: Pahari Miniature
 domain: painting
 feeling: a love letter painted with a very fine brush
 from: hill courts of the western Himalaya, 17th to 19th century
-by: prathmesh-garule
+by: TheLLMshop
 status: starter
 palette: ["#E9A820", "#B3261E", "#2F5D50", "#F3E9D2", "#28406B"]
 ---

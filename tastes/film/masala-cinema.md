@@ -4,7 +4,7 @@ title: Masala Cinema
 domain: film
 feeling: you laughed, cried, danced and got your money's worth
 from: Hindi, Tamil and Telugu popular cinema, at full force from the 1970s
-by: prathmesh-garule
+by: TheLLMshop
 status: starter
 ---
 

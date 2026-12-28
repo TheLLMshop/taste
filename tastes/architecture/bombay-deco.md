@@ -4,7 +4,7 @@ title: Bombay Deco
 domain: architecture
 feeling: an evening walk by the sea in your good shoes
 from: Mumbai, 1930s to 1950s
-by: prathmesh-garule
+by: TheLLMshop
 status: starter
 palette: ["#F3DFA2", "#EFB7A0", "#8CC5B8", "#FBF7EC", "#7B3F2A"]
 ---

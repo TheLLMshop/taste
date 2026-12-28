@@ -4,7 +4,7 @@ title: Family Snapshot
 domain: photography
 feeling: everyone squinting, nobody ready, all of them there
 from: albums, biscuit tins and phone galleries
-by: prathmesh-garule
+by: TheLLMshop
 status: starter
 ---
 

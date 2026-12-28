@@ -4,7 +4,7 @@ title: Love Letter
 domain: writing
 feeling: read standing up, in the hallway, with the door still open
 from: envelopes under pillows
-by: prathmesh-garule
+by: TheLLMshop
 status: starter
 ---
 

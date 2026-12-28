@@ -4,7 +4,7 @@ title: Quiet Interior
 domain: painting
 feeling: an empty room that has just been left, or is waiting
 from: Copenhagen, around 1900
-by: prathmesh-garule
+by: TheLLMshop
 status: starter
 palette: ["#8E8F88", "#C9C7BD", "#5B5A54", "#E4E1D6", "#3A332C"]
 ---

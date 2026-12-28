@@ -4,7 +4,7 @@ title: Kept Scrapbook
 domain: collage
 feeling: a drawer full of things too small to throw away
 from: kitchen tables, everywhere, and most Pinterest boards worth following
-by: prathmesh-garule
+by: TheLLMshop
 status: starter
 ---
 

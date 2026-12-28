@@ -5,7 +5,7 @@ domain: ink painting
 feeling: five strokes, and the bamboo is moving
 from: China, 6th century onward
 after: Xie He's six principles of painting, about 550
-by: prathmesh-garule
+by: TheLLMshop
 status: starter
 palette: ["#F4EFE4", "#1B1A19", "#6A6763", "#A63A2B"]
 ---

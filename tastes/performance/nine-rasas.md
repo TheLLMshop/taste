@@ -5,7 +5,7 @@ domain: performance
 feeling: a whole theatre tasting the same emotion at once
 from: India, the Nāṭyaśāstra
 after: Bharata's theory of rasa
-by: prathmesh-garule
+by: TheLLMshop
 status: starter
 ---
 

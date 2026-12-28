@@ -4,7 +4,7 @@ title: Risograph Zine
 domain: print
 feeling: made by a friend last night, and there are only 60 copies
 from: small presses and copy shops, using Japanese stencil duplicators
-by: prathmesh-garule
+by: TheLLMshop
 status: starter
 palette: ["#F4F1E6", "#FF48B0", "#0078BF", "#FFE800"]
 ---

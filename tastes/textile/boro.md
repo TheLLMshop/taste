@@ -4,7 +4,7 @@ title: Boro
 domain: textile
 feeling: a jacket that is mostly repairs
 from: farming and fishing villages in northern Japan
-by: prathmesh-garule
+by: TheLLMshop
 status: starter
 ---
 

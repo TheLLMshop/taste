@@ -5,7 +5,7 @@ domain: film
 feeling: a family dinner filmed by the cousin nobody trusts
 from: Copenhagen, 13 March 1995
 after: the Vow of Chastity, signed by Lars von Trier and Thomas Vinterberg
-by: prathmesh-garule
+by: TheLLMshop
 status: starter
 ---
 

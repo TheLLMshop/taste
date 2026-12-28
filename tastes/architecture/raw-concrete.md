@@ -4,7 +4,7 @@ title: Raw Concrete
 domain: architecture
 feeling: small, sheltered and slightly afraid
 from: post-war Europe, India, Brazil and Japan
-by: prathmesh-garule
+by: TheLLMshop
 status: starter
 palette: ["#9A968E", "#6F6B64", "#D8D4CB", "#1E1D1B", "#E3B505"]
 ---

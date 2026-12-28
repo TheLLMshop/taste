@@ -4,7 +4,7 @@ title: Wabi-sabi
 domain: craft
 feeling: the cup you always reach for, the chipped one
 from: Japanese tea culture
-by: prathmesh-garule
+by: TheLLMshop
 status: starter
 ---
 

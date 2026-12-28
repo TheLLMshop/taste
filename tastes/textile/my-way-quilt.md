@@ -5,7 +5,7 @@ domain: textile
 feeling: a strict grid that got up and danced
 from: Gee's Bend, Alabama
 after: the Gee's Bend quiltmakers, who call their improvised quilts "my way"
-by: prathmesh-garule
+by: TheLLMshop
 status: starter
 palette: ["#2F4A6D", "#8E2A23", "#C9B48A", "#5C6B4A", "#EDE6D6"]
 ---

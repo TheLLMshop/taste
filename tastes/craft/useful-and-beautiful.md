@@ -5,7 +5,7 @@ domain: decorative arts
 feeling: a chair made by someone who whistled while making it
 from: Britain, 1860s onward, the Arts and Crafts movement
 after: William Morris's lectures, Hopes and Fears for Art, 1882
-by: prathmesh-garule
+by: TheLLMshop
 status: starter
 palette: ["#2F4538", "#7A2E1D", "#C6A15B", "#28456B", "#EFE7D3"]
 ---

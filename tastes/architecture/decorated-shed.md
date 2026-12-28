@@ -5,7 +5,7 @@ domain: architecture
 feeling: a plain box with a magnificent sign, at 60 miles an hour
 from: the Las Vegas Strip, 1968
 after: Robert Venturi, Denise Scott Brown and Steven Izenour, Learning from Las Vegas, 1972
-by: prathmesh-garule
+by: TheLLMshop
 status: starter
 palette: ["#E4002B", "#FFC72C", "#00A3AD", "#F7F3E8", "#2D2926"]
 ---

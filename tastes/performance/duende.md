@@ -5,7 +5,7 @@ domain: music
 feeling: the voice cracks and the whole room stops breathing
 from: Andalusia, flamenco and deep song
 after: Federico García Lorca's lecture on the duende, 1933
-by: prathmesh-garule
+by: TheLLMshop
 status: starter
 palette: ["#0F0B0A", "#7A1212", "#D9B27C", "#EDE3D2"]
 ---

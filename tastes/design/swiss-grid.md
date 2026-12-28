@@ -4,7 +4,7 @@ title: Swiss Grid
 domain: graphic design
 feeling: calm authority, like a train timetable that is also beautiful
 from: Zürich and Basel, 1950s onward
-by: prathmesh-garule
+by: TheLLMshop
 status: starter
 palette: ["#FFFFFF", "#0A0A0A", "#E2231A"]
 ---

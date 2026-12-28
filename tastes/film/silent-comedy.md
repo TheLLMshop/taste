@@ -4,7 +4,7 @@ title: Silent Comedy
 domain: film
 feeling: a very serious person having a very bad day
 from: Hollywood, 1910s to 1920s
-by: prathmesh-garule
+by: TheLLMshop
 status: starter
 ---
 

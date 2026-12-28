@@ -5,7 +5,7 @@ domain: animation
 feeling: a drawing that seems to have made up its own mind
 from: animation studios of the 1930s
 after: Frank Thomas and Ollie Johnston's twelve principles, The Illusion of Life, 1981
-by: prathmesh-garule
+by: TheLLMshop
 status: starter
 ---
 

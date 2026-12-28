@@ -5,7 +5,7 @@ domain: performance
 feeling: a ghost crossing a bridge, one foot at a time
 from: Japan, 14th century onward
 after: Zeami Motokiyo's treatises
-by: prathmesh-garule
+by: TheLLMshop
 status: starter
 ---
 

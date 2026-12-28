@@ -5,7 +5,7 @@ domain: painting
 feeling: an old man in bed, cutting a garden out of the air
 from: the south of France, 1940s and 50s
 after: Henri Matisse's late cut-outs
-by: prathmesh-garule
+by: TheLLMshop
 status: starter
 ---
 

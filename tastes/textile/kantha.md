@@ -5,7 +5,7 @@ domain: textile
 feeling: your grandmother's sari, still keeping you warm
 from: Bengal, now West Bengal and Bangladesh
 after: the women who stitched them for their own homes
-by: prathmesh-garule
+by: TheLLMshop
 status: starter
 palette: ["#F3ECDD", "#B3282D", "#27406B", "#3C3A36", "#C79A3B"]
 ---

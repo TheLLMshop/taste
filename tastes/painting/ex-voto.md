@@ -4,7 +4,7 @@ title: Ex-voto
 domain: folk painting
 feeling: a thank-you note to heaven, with the accident included
 from: Mexican churches, 18th century to now
-by: prathmesh-garule
+by: TheLLMshop
 status: starter
 ---
 

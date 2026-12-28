@@ -4,7 +4,7 @@ title: Ajrakh Block Print
 domain: textile
 feeling: the night sky, folded and worn
 from: Kutch (India) and Sindh (Pakistan)
-by: prathmesh-garule
+by: TheLLMshop
 status: starter
 palette: ["#14284B", "#8C1C13", "#0E0E10", "#EFE6D5"]
 ---
