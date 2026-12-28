@@ -5,7 +5,7 @@ domain: writing
 feeling: you looked up and it was 2am
 from: American crime paperbacks
 after: Elmore Leonard's ten rules, The New York Times, 2001
-by: prathmesh-garule
+by: TheLLMshop
 status: starter
 ---
 

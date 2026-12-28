@@ -4,7 +4,7 @@ title: Kolam
 domain: floor drawing
 feeling: someone was up before you, and wished you well
 from: doorsteps in Tamil Nadu and across South India
-by: prathmesh-garule
+by: TheLLMshop
 status: starter
 ---
 

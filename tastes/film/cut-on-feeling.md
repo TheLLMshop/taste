@@ -5,7 +5,7 @@ domain: film editing
 feeling: you didn't see the cut, you only blinked
 from: the cutting room
 after: Walter Murch's rule of six, In the Blink of an Eye
-by: prathmesh-garule
+by: TheLLMshop
 status: starter
 ---
 

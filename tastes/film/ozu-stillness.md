@@ -4,7 +4,7 @@ title: Ozu Stillness
 domain: film
 feeling: tea getting cold while a family almost says something
 from: Tokyo, 1949 to 1962
-by: prathmesh-garule
+by: TheLLMshop
 status: starter
 palette: ["#D9CDB4", "#6E7F73", "#B3392F", "#2B2A28"]
 ---

@@ -5,7 +5,7 @@ domain: information design
 feeling: a well-drawn map, where the longer you look the more there is
 from: statistical atlases of the 1800s, and the people who studied them
 after: Edward Tufte, The Visual Display of Quantitative Information, 1983
-by: prathmesh-garule
+by: TheLLMshop
 status: starter
 palette: ["#FFFFFF", "#333333", "#9A9A9A", "#B5382A"]
 ---

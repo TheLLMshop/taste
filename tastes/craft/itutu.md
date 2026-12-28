@@ -5,7 +5,7 @@ domain: sculpture
 feeling: the calmest person in a room where everything is on fire
 from: Yoruba culture, West Africa
 after: Yoruba critics' own criteria, as recorded by Robert Farris Thompson
-by: prathmesh-garule
+by: TheLLMshop
 status: starter
 palette: ["#3A2418", "#8A5A34", "#1F3F66", "#F1E9DA"]
 ---

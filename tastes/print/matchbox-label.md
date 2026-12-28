@@ -4,7 +4,7 @@ title: Matchbox Label
 domain: print
 feeling: a whole myth on a rectangle you can lose in your pocket
 from: Sivakasi, Tamil Nadu, and match factories worldwide
-by: prathmesh-garule
+by: TheLLMshop
 status: starter
 palette: ["#D7261E", "#F6C231", "#14532D", "#F7EBD0", "#1B1B1B"]
 ---

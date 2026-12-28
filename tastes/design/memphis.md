@@ -4,7 +4,7 @@ title: Memphis
 domain: product design
 feeling: a serious object wearing a silly hat, and meaning it
 from: Milan, 1981 to 1987
-by: prathmesh-garule
+by: TheLLMshop
 status: starter
 palette: ["#FF5C8A", "#FFD23F", "#1FB5A8", "#2B2B2B", "#FFFFFF"]
 ---

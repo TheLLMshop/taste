@@ -4,7 +4,7 @@ title: Street Moment
 domain: photography
 feeling: you turned your head and the whole street rhymed
 from: pavements everywhere, small cameras, from the 1930s
-by: prathmesh-garule
+by: TheLLMshop
 status: starter
 ---
 

@@ -4,7 +4,7 @@ title: Candlelit Baroque
 domain: painting
 feeling: someone opened a door and caught them
 from: Rome, Naples and Utrecht, from about 1600
-by: prathmesh-garule
+by: TheLLMshop
 status: starter
 palette: ["#120C08", "#6B2A1A", "#C98B3B", "#E9D3A8"]
 ---

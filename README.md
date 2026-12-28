@@ -41,13 +41,13 @@ Ira Glass, who makes *This American Life*, said that people who do creative work
 **Claude Code, Codex, Cursor and other agents that support skills**
 
 ```sh
-npx skills add prathmesh-garule/taste
+npx skills add TheLLMshop/taste
 ```
 
 or, for Claude Code by hand:
 
 ```sh
-git clone https://github.com/prathmesh-garule/taste ~/.claude/skills/taste
+git clone https://github.com/TheLLMshop/taste ~/.claude/skills/taste
 ```
 
 Then ask in your own words:

@@ -4,7 +4,7 @@ title: Plain Speech
 domain: writing
 feeling: a clever friend telling you the truth, quickly
 from: good letters, good signs and good shopkeepers
-by: prathmesh-garule
+by: TheLLMshop
 status: starter
 ---
 

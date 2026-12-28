@@ -4,7 +4,7 @@ title: Ukiyo-e
 domain: print
 feeling: a passing moment, held flat so you can look at it properly
 from: Edo-period Japan, 17th to 19th century
-by: prathmesh-garule
+by: TheLLMshop
 status: starter
 palette: ["#1F3A5F", "#EADFC8", "#C8553D", "#7A8B6F", "#22201D"]
 ---

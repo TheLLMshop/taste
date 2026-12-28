@@ -4,7 +4,7 @@ title: Irani Café
 domain: places
 feeling: nobody will hurry you, though the owner may shout
 from: Bombay, from the early 1900s
-by: prathmesh-garule
+by: TheLLMshop
 status: starter
 ---
 

@@ -5,7 +5,7 @@ domain: writing
 feeling: two things side by side, and a small click
 from: Japan, 17th century onward
 after: the practice of Bashō, Buson and Issa
-by: prathmesh-garule
+by: TheLLMshop
 status: starter
 ---
 

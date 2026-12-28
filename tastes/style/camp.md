@@ -5,7 +5,7 @@ domain: style
 feeling: far too much, performed with a completely straight back
 from: theatres, drag bars and opera houses, much of it queer culture
 after: Susan Sontag, "Notes on 'Camp'", 1964
-by: prathmesh-garule
+by: TheLLMshop
 status: starter
 palette: ["#C2185B", "#F4C430", "#4B0082", "#0F7173", "#FFF1E6"]
 ---

@@ -5,7 +5,7 @@ domain: product design
 feeling: a tool that waits quietly until you need it
 from: Frankfurt and Ulm, from the 1950s
 after: Dieter Rams, ten principles for good design
-by: prathmesh-garule
+by: TheLLMshop
 status: starter
 palette: ["#F2F1EC", "#C9C8C2", "#3A3A38", "#E8A317", "#4B7F52"]
 ---

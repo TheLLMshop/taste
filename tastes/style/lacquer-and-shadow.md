@@ -5,7 +5,7 @@ domain: light
 feeling: lifting the lid of a black bowl in a dim room
 from: Japanese houses before electric light
 after: Jun'ichirō Tanizaki, In Praise of Shadows, 1933
-by: prathmesh-garule
+by: TheLLMshop
 status: starter
 palette: ["#15100D", "#3B1512", "#5A4632", "#B08D4C", "#CFC4AE"]
 ---

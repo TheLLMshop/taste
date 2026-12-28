@@ -4,7 +4,7 @@ title: Table After Lunch
 domain: photography
 feeling: everyone was here a minute ago, and it was good
 from: Dutch breakfast paintings, by way of family kitchens
-by: prathmesh-garule
+by: TheLLMshop
 status: starter
 ---
 

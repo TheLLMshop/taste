@@ -4,7 +4,7 @@ title: Film Noir
 domain: film
 feeling: you already know it ends badly, and you stay
 from: Hollywood, 1940s and 1950s, with German Expressionist roots
-by: prathmesh-garule
+by: TheLLMshop
 status: starter
 palette: ["#0B0B0B", "#F1EFE9", "#6E6C68"]
 ---

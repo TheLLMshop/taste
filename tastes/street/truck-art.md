@@ -4,7 +4,7 @@ title: Truck Art
 domain: folk art
 feeling: joy at 60 km/h, with a warning about following too close
 from: highways of India and Pakistan (this file follows the Indian style)
-by: prathmesh-garule
+by: TheLLMshop
 status: starter
 palette: ["#F5A800", "#D4145A", "#00853E", "#0057B8", "#FFFFFF", "#111111"]
 ---

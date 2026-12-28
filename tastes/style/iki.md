@@ -5,7 +5,7 @@ domain: style
 feeling: someone who could charm you, and has decided not to try
 from: the pleasure quarters and merchant streets of Edo, now Tokyo
 after: Kuki Shūzō, The Structure of Iki, 1930
-by: prathmesh-garule
+by: TheLLMshop
 status: starter
 palette: ["#5B6770", "#6B4F3A", "#2E4756", "#D8D3C8", "#1E1E1E"]
 ---

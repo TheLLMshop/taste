@@ -4,7 +4,7 @@ title: Courtyard House
 domain: architecture
 feeling: a square of sky that belongs to your family
 from: Kerala, Rajasthan, Morocco, Andalusia, Beijing and more
-by: prathmesh-garule
+by: TheLLMshop
 status: starter
 ---
 
