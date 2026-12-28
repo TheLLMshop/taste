@@ -82,6 +82,9 @@ blockquote{background:#fff;color:var(--ink);padding:14px 16px;overflow-wrap:anyw
 .ask{display:grid;gap:20px;align-content:start}
 .also li{border-top:2px solid var(--ink)}
 .also li a{display:block;padding:12px 0;font-weight:700}
+.people li{border-top:2px solid var(--ink);padding:12px 0}
+.people li a:first-child{font-weight:700;margin-right:12px}
+#people h2{margin-bottom:24px}
 form{display:grid;gap:18px;background:#fff;padding:clamp(18px,3vw,36px)}
 form label{display:block;font-weight:700}
 form small{display:block;color:var(--soft);font-size:15px;line-height:1.4}

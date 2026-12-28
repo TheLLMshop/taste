@@ -11,6 +11,7 @@
     { "source": "/github", "destination": "https://github.com/TheLLMshop/taste", "permanent": false },
     { "source": "/share", "destination": "https://github.com/TheLLMshop/taste/issues/new?template=share-a-taste.yml", "permanent": false },
     { "source": "/correct", "destination": "https://github.com/TheLLMshop/taste/issues/new?template=correct-a-taste.yml", "permanent": false },
+    { "source": "/wanted", "destination": "https://github.com/TheLLMshop/taste/blob/main/WANTED.md", "permanent": false },
     { "source": "/contributing", "destination": "https://github.com/TheLLMshop/taste/blob/main/CONTRIBUTING.md", "permanent": false }
   ],
   "headers": [

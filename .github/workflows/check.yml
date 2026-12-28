@@ -12,3 +12,24 @@ jobs:
         with: { node-version: 22 }
       - run: node scripts/check.mjs --ci
       - run: node site/build.mjs
+
+  # Contributors don't need to touch tastes/INDEX.md, so their pull requests never clash over it.
+  # After a merge this puts the refreshed index on the update-index branch, ready to open as a pull request.
+  index:
+    if: github.event_name == 'push'
+    needs: check
+    runs-on: ubuntu-latest
+    permissions: { contents: write }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: |
+          node scripts/check.mjs
+          if git diff --quiet -- tastes/INDEX.md; then exit 0; fi
+          git config user.name TheLLMshop
+          git config user.email TheLLMshop@users.noreply.github.com
+          git checkout -b update-index
+          git commit -m "Refresh the index" -- tastes/INDEX.md
+          git push --force origin update-index
+          echo "::notice::The index needs a refresh. Open and merge: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/compare/main...update-index?expand=1"

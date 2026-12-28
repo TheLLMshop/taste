@@ -31,3 +31,8 @@ body:
       label: Where can we see it?
       description: Real works, places or people. Links or photos you took are welcome.
     validations: { required: true }
+  - type: input
+    id: know
+    attributes:
+      label: How do you know it? (optional)
+      description: You make it, collect it, grew up with it, can't stop looking at it...
