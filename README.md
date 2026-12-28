@@ -6,6 +6,8 @@ AI can make anything now, and most of it looks the same. The tools are not short
 
 Each one is a short text file that an AI can read before it makes your website, poster, image or video.
 
+**[Browse them at taste.thellmshop.com](https://taste.thellmshop.com)**, copy a link and give it to your AI.
+
 > "So the main things left are creativity, taste…"
 >
 > Naval Ravikant on what matters once AI has the knowledge and the agency, [on video](https://www.youtube.com/watch?v=v6MWNrVbM4E&t=4123s) and in [*The AI Industrial Revolution*](https://nav.al/industrial), June 2026
