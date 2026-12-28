@@ -1,0 +1,33 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "",
+  "buildCommand": "node site/build.mjs",
+  "outputDirectory": "dist",
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "github": { "silent": true },
+  "redirects": [
+    { "source": "/github", "destination": "https://github.com/TheLLMshop/taste", "permanent": false },
+    { "source": "/share", "destination": "https://github.com/TheLLMshop/taste/issues/new?template=share-a-taste.yml", "permanent": false },
+    { "source": "/correct", "destination": "https://github.com/TheLLMshop/taste/issues/new?template=correct-a-taste.yml", "permanent": false },
+    { "source": "/contributing", "destination": "https://github.com/TheLLMshop/taste/blob/main/CONTRIBUTING.md", "permanent": false }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "Content-Security-Policy", "value": "default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; connect-src 'self'; form-action 'self' https://github.com; base-uri 'none'; frame-ancestors 'none'" },
+        { "key": "X-Content-Type-Options", "value": "nosniff" },
+        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" }
+      ]
+    },
+    {
+      "source": "/(.*)\\.md",
+      "headers": [
+        { "key": "Content-Type", "value": "text/plain; charset=utf-8" },
+        { "key": "Access-Control-Allow-Origin", "value": "*" }
+      ]
+    }
+  ]
+}
