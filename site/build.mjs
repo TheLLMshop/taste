@@ -7,7 +7,7 @@ import { fileURLToPath } from 'node:url'
 
 const SITE = 'https://taste.thellmshop.com'
 const HOST = SITE.replace('https://', '')
-const UNSIGNED = ['prathmesh-garule'] // starter files were drafted with AI help, so they carry no byline here
+const UNSIGNED = ['prathmesh-garule', 'TheLLMshop'] // starter files were drafted with AI help, so they carry no byline here
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..')
 const dist = join(root, 'dist')
