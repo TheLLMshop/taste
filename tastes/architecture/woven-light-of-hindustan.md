@@ -1,6 +1,6 @@
 ---
 name: woven-light-of-hindustan
-title: The Woven Light of Hindustan — The Art of Indian Jali
+title: Carved Light
 domain: architecture
 feeling: sunlight woven into stone, with a breeze passing through
 from: Gujarat, Rajasthan and Mughal India
@@ -9,7 +9,7 @@ status: starter
 palette: ["#D4B58C", "#F2EADB", "#AD8050", "#49382C", "#E8C87B"]
 ---
 
-# The Woven Light of Hindustan — The Art of Indian Jali
+# Carved Light
 
 ## What it believes
 A wall does not always have to separate.
