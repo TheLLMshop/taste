@@ -39,6 +39,14 @@ We link to these and don't copy them. Where a text shaped one of our files, the 
 - Edward Tufte, *The Visual Display of Quantitative Information*, 1983. → [Quiet Data](tastes/design/quiet-data.md)
 - Frank Thomas and Ollie Johnston, *The Illusion of Life*, 1981, on [twelve principles of animation](https://en.wikipedia.org/wiki/Twelve_basic_principles_of_animation). → [Living Line](tastes/film/living-line.md)
 
+## Cutting and moving pictures
+
+- David Bordwell, [on Hong Kong action](https://www.davidbordwell.net/blog/2011/01/14/planet-hong-kong-the-dragon-dances/), 2011. Why fast fights can stay readable. → [Clear Action](tastes/film/clear-action.md)
+- Andrew Tracy and others, [*The Essay Film*](https://www.bfi.org.uk/sight-and-sound/features/essay-film), *Sight and Sound*, 2013. → [Essay Film](tastes/film/essay-film.md)
+- Ishita Tiwary, *Video Culture in India: The Analog Era*. [An extract on wedding videos](https://theprint.in/pageturner/excerpt/rajesh-khanna-dimple-kapadia-set-the-wedding-video-aesthetic-delhi-couples-lapped-it-up/2348307). → [X Weds Z](tastes/film/x-weds-z.md)
+- Skyler Finite on X, [on tiring of over-animated AI videos](https://x.com/skyler_fs/status/2107923231617556849), and The Panic, [on clips that start and end anywhere](https://x.com/ThePanic16/status/2127709121268904431). Both shaped the video list in [`SLOP.md`](SLOP.md).
+- Ed Lawrence on X, [on simpler edits](https://x.com/Ed_FilmBooth/status/1824048665096335527). → [Let Them Talk](tastes/film/let-them-talk.md)
+
 ## What's missing
 
 A lot. This shelf leans on what is written down and available in English. We'd love texts from Latin America, the Islamic world, South-East Asia, the Pacific and Indigenous traditions, and anything on music, dance, food or gardens. [Add one](CONTRIBUTING.md), in any language.

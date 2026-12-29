@@ -22,6 +22,7 @@ Other people are working on this problem too. We didn't copy their text. We link
 | [blader/humanizer](https://github.com/blader/humanizer) | Taking the machine sound out of writing | MIT |
 | [smixs/visual-skills](https://github.com/smixs/visual-skills) | Directing AI video through drama and editing, not only prompt wording | CC BY 4.0 |
 | [LottieFiles/motion-design-skill](https://github.com/LottieFiles/motion-design-skill) | Timing, easing and choreography for motion | MIT |
+| [zhuyansen/awesome-claude-video-skills](https://github.com/zhuyansen/awesome-claude-video-skills) | A tested directory of tools that let coding agents make video | CC0-1.0 |
 | [dauzic99/wada-colors](https://github.com/dauzic99/wada-colors) | Sanzo Wada's 1930s colour combinations, ready for agents | MIT |
 | [kzhrknt/awesome-design-md-jp](https://github.com/kzhrknt/awesome-design-md-jp) | Getting Japanese typography right | MIT |
 | [funboy322/avoid-ai-design](https://github.com/funboy322/avoid-ai-design) | Finding AI habits in a page, including the newer "tasteful" ones | MIT |

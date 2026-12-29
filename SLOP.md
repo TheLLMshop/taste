@@ -29,6 +29,10 @@ Ask of each one: **did I choose this, or did it arrive?**
 - Drone, sunrise, laughing friends, drone.
 - Music that tells you the feeling before the picture has earned it.
 - A caption pop on every word.
+- Everything animated because it could be: several type styles, several colours, all bouncing.
+- Clips that start and stop anywhere, as if nobody watched them.
+- Every breath cut out, then zooms added to replace the life.
+- App screens tilted in dark space with a glow behind them.
 
 ## Words
 
